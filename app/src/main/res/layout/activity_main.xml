@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Titre de l'application -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="IoT Monitor"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="25dp"/>
+
+    <!-- État général du système -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="État : non connecté"
+        android:textSize="18sp"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Affichage de la température -->
+    <TextView
+        android:id="@+id/tvTemperature"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Température : -- °C"
+        android:textSize="20sp"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- Affichage de l'humidité -->
+    <TextView
+        android:id="@+id/tvHumidity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Humidité : -- %"
+        android:textSize="20sp"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Texte explicatif du seuil -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Seuil de température (°C) :"
+        android:textSize="16sp"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Champ pour saisir le seuil -->
+    <EditText
+        android:id="@+id/etThreshold"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Exemple : 30"
+        android:inputType="numberDecimal"
+        android:textSize="18sp"
+        android:layout_marginBottom="20dp"/>
+
+
+    <!-- Contrôle de la LED -->
+    <Switch
+        android:id="@+id/switchLed"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Activer la LED"
+        android:textSize="18sp"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Affichage de l'état de la LED -->
+    <TextView
+        android:id="@+id/tvLedStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LED : OFF"
+        android:textSize="18sp"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Bouton pour générer les mesures -->
+    <Button
+        android:id="@+id/btnSimulate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Générer une mesure"
+        android:textSize="16sp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Bouton pour réinitialiser l'interface -->
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Réinitialiser"
+        android:textSize="16sp"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- Zone d'affichage des alertes -->
+    <TextView
+        android:id="@+id/tvAlert"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Alerte : aucune"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="15dp"/>
+    <TextView
+        android:id="@+id/tvLastMeasurement"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dernière mesure : aucune"
+        android:textSize="16sp"
+        android:layout_marginBottom="15dp"/>
+
+
+
+
+
+</LinearLayout>
